@@ -70,6 +70,16 @@ export default function Reporting() {
               <span className="rune" style={{ color: "var(--huginn)" }} aria-hidden="true">
                 &#5817;
               </span>
+              <h3>Text Any Time &middot; Instant</h3>
+              <p>
+                A question pops up, text it in. The answer and the why come back
+                while it still matters.
+              </p>
+            </div>
+            <div className="cell">
+              <span className="rune" style={{ color: "var(--bone)" }} aria-hidden="true">
+                &#5847;
+              </span>
               <h3>Daily &middot; 2 minutes</h3>
               <p>
                 The brief, with your coffee. Skim, act on anything urgent, move on
@@ -77,23 +87,13 @@ export default function Reporting() {
               </p>
             </div>
             <div className="cell">
-              <span className="rune" style={{ color: "var(--bone)" }} aria-hidden="true">
-                &#5847;
+              <span className="rune" style={{ color: "var(--muninn)" }} aria-hidden="true">
+                &#5850;
               </span>
               <h3>Monthly &middot; 20 minutes</h3>
               <p>
                 The one-page review. Enough to plan the month without drowning in
                 charts.
-              </p>
-            </div>
-            <div className="cell">
-              <span className="rune" style={{ color: "var(--muninn)" }} aria-hidden="true">
-                &#5850;
-              </span>
-              <h3>Quarterly &middot; 1 hour</h3>
-              <p>
-                Sit down with the trend lines, see what&apos;s compounding, and set
-                direction.
               </p>
             </div>
           </div>
