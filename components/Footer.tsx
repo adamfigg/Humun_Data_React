@@ -15,6 +15,7 @@ export default function Footer() {
           <Link href="/reporting">Reporting</Link>
           <Link href="/about">About</Link>
           <Link href="/contact">Contact</Link>
+          <Link href="/legal">Legal</Link>
         </nav>
       </div>
     </footer>
