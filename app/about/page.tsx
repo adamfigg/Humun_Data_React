@@ -28,7 +28,7 @@ export default function About() {
           </div>
           <div className="prose reveal">
             <p>
-              We spent a decade doing this job inside large companies: watching
+              We spent decades doing this job inside large companies: watching
               the metrics, chasing the anomalies, writing the morning summary for
               executives. The tools were expensive and the hours were long, but
               the outcome was simple &mdash; leaders started every day knowing
@@ -40,7 +40,7 @@ export default function About() {
               Analytics. So we packaged the job itself into an agent:{" "}
               <strong>
                 the watching, the judgment, and the memory of someone who has done
-                this for ten-plus years.
+                this for decades.
               </strong>{" "}
               The name comes from Odin&apos;s two ravens &mdash; thought and memory,
               who flew out each morning and came back with the news. That&apos;s the
@@ -99,7 +99,7 @@ export default function About() {
           </div>
           <div className="stat-row reveal">
             <div className="stat">
-              <div className="n h">10+ yrs</div>
+              <div className="n h">Decades</div>
               <div className="l">
                 of analyst experience and judgment built into the agent
               </div>
