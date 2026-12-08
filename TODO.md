@@ -37,8 +37,9 @@ holds: **build each piece and get it working before starting the next.**
 5. **Stripe payment (Stripe Checkout)** — the "second" build. Stripe hosts the
    payment page so card data never touches our servers.
 
-6. **"HuMun" brand / domain check** — the site already uses `humun.io` email
-   addresses. Confirm the domain and trademark are secured before launch.
+6. **"HuMun" brand / domain check** — the site's contact addresses are on
+   `humundata.com` (info@, odin@, stefan@). Confirm each inbox receives mail and
+   that the trademark is secured before launch.
 
 ## Product constraints (inherited from the analytics engine repo)
 
