@@ -202,6 +202,12 @@ footer nav.f a:hover{color:var(--bone)}
 .prose p+p{margin-top:1.2em}
 .prose strong{color:var(--bone);font-weight:400}
 
+/* legal page */
+.legal h3{color:var(--bone);font-size:1.2rem;margin:2.2em 0 .6em}
+.legal h3+p{margin-top:0}
+.legal .updated{font-family:'IBM Plex Mono',monospace;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+.legal a{color:var(--bone);text-decoration:underline;text-underline-offset:3px}
+
 .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--hairline);border:1px solid var(--hairline)}
 .trio .cell{background:var(--night);padding:44px 38px}
 .trio .cell .rune{font-size:1.9rem;margin-bottom:16px}

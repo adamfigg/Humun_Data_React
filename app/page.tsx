@@ -13,7 +13,7 @@ export default function Home() {
           </h1>
           <p className="lede">
             HuMun is a senior data analyst that never sleeps: an AI agent with
-            ten&#8209;plus years of judgment built in, watching your site, store,
+            decades of judgment built in, watching your site, store,
             and ad data around the clock. Every morning it tells you{" "}
             <strong>what changed, why, and what to do about it.</strong> No
             dashboards to decode. No analyst to hire.
@@ -48,7 +48,7 @@ export default function Home() {
         <div className="wrap">
           <div className="section-head reveal">
             <p className="eyebrow">Meet your analyst</p>
-            <h2>Ten years of experience, on duty every night.</h2>
+            <h2>Decades of experience, on duty every night.</h2>
           </div>
           <div className="ravens reveal">
             <div className="raven-col hug">
